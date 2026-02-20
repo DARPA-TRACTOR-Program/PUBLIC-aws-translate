@@ -1,0 +1,6 @@
+[submodule "examples/c2rust-docker"]
+	path = examples/c2rust-docker
+	url = git@github.com:DARPA-TRACTOR-Program/PUBLIC-c2rust-docker.git
+[submodule "examples/llm-docker"]
+	path = examples/llm-docker
+	url = git@github.com:DARPA-TRACTOR-Program/PUBLIC-llm-docker.git
